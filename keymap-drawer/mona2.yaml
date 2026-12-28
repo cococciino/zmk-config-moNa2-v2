@@ -42,7 +42,7 @@ layers:
   - {t: '&to_layer_0 INT_HENKAN', h: '3'}
   - BACKSPACE
   - {t: ENTER, h: '1'}
-  - {t: PRINTSCREEN, h: '4'}
+  - {t: ESCAPE, h: '4'}
   '1':
   - +
   - KP 7
@@ -83,7 +83,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - DELETE
   - {type: held}
   - {t: ▽, type: trans}
   '2':
@@ -126,7 +126,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - DEL
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '3':
