@@ -79,3 +79,34 @@
     };
 
 };
+
+/*キー入力中のオートマウスレイヤー誤爆防止*/  //auto
+&zip_temp_layer {
+    require-prior-idle-ms = <200>;
+};
+
+/ {
+  /omit-if-no-ref/ zip_temp_layer: zip_temp_layer {
+    compatible = "zmk,input-processor-temp-layer";
+    #input-processor-cells = <2>;
+    require-prior-idle-ms = <200>; /* キー押下後、何msオートマウスレイヤに入らないようにするか、誤爆防止 */
+  };
+};
+
+&tb_right_listener {
+    status = "okay";
+
+    input-processors =
+        <&sensor_rotation_right>,
+        <&zip_temp_layer 5 1200>; /* オートマウスレイヤーの指定とトラボ操作及びマウスボタン押下後に滞留する時間 */
+};
+
+&zip_temp_layer {
+    excluded-positions = <
+        5
+        7
+        8
+        30
+        31
+    >;
+};j
