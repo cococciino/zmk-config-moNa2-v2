@@ -79,7 +79,7 @@
 &kp Q             &kp W         &kp E         &kp R                        &kp T                                                      &kp Y        &kp U  &kp I      &kp O    &kp P
 &kp A             &kp S         &kp D         &kp F                        &kp G                                       &kp PAGE_UP    &kp H        &kp J  &kp K      &kp L    &kp MINUS
 &mt LEFT_SHIFT Z  &kp X         &kp C         &kp V                        &kp B        &kp TAB                        &kp PAGE_DOWN  &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LCTRL         &kp LEFT_ALT  &kp LEFT_WIN  &mt LEFT_SHIFT INT_MUHENKAN  &lt 2 SPACE  &lt_to_layer_0 3 INT_HENKAN    &kp BACKSPACE  &lt 1 ENTER                             &lt 4 PRINTSCREEN
+&kp LCTRL         &kp LEFT_ALT  &kp LEFT_WIN  &mt LEFT_SHIFT INT_MUHENKAN  &lt 2 SPACE  &lt_to_layer_0 3 INT_HENKAN    &kp BACKSPACE  &lt 1 ENTER                             &lt 4 ESCAPE
             >;
 
             sensor-bindings = <&inc_dec_kp (LC(PLUS)) LC(MINUS)>;
@@ -87,10 +87,10 @@
 
         layer_1 {
             bindings = <
-&kp PLUS      &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp LEFT_PARENTHESIS                    &kp RIGHT_PARENTHESIS  &kp EXCLAMATION  &kp AMPERSAND  &kp DOLLAR         &kp NON_US_BACKSLASH
-&kp ASTERISK  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp LEFT_BRACKET                &trans  &kp RIGHT_BRACKET      &kp PERCENT      &kp SQT        &kp DOUBLE_QUOTES  &kp AT_SIGN
-&kp SLASH     &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp LEFT_BRACE        &trans    &trans  &kp RIGHT_BRACE        &kp UNDERSCORE   &kp SEMICOLON  &kp COLON          &kp QUESTION
-&kp EQUAL     &kp KP_NUMBER_0  &trans           &trans           &trans                &trans    &trans  &trans                                                                    &trans
+&kp PLUS      &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp LEFT_PARENTHESIS                        &kp RIGHT_PARENTHESIS  &kp EXCLAMATION  &kp AMPERSAND  &kp DOLLAR         &kp NON_US_BACKSLASH
+&kp ASTERISK  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp LEFT_BRACKET                &trans      &kp RIGHT_BRACKET      &kp PERCENT      &kp SQT        &kp DOUBLE_QUOTES  &kp AT_SIGN
+&kp SLASH     &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp LEFT_BRACE        &trans    &trans      &kp RIGHT_BRACE        &kp UNDERSCORE   &kp SEMICOLON  &kp COLON          &kp QUESTION
+&kp EQUAL     &kp KP_NUMBER_0  &trans           &trans           &trans                &trans    &kp DELETE  &trans                                                                    &trans
             >;
 
             sensor-bindings = <&scroll_right_left>;
@@ -98,10 +98,10 @@
 
         layer_2 {
             bindings = <
-&trans  &kp F1  &kp F2   &kp F3   &kp F4                     &trans  &trans          &trans    &trans     &trans
-&trans  &kp F5  &kp F6   &kp F7   &kp F8             &trans  &trans  &mkp MB1        &kp UP    &mkp MB2   &trans
-&trans  &kp F9  &kp F10  &kp F11  &kp F12  &trans    &trans  &trans  &kp LEFT_ARROW  &kp DOWN  &kp RIGHT  &trans
-&trans  &trans  &trans   &trans   &trans   &trans    &trans  &trans                                       &trans
+&trans  &kp F1  &kp F2   &kp F3   &kp F4                      &trans  &trans          &trans    &trans     &trans
+&trans  &kp F5  &kp F6   &kp F7   &kp F8             &trans   &trans  &mkp MB1        &kp UP    &mkp MB2   &trans
+&trans  &kp F9  &kp F10  &kp F11  &kp F12  &trans    &trans   &trans  &kp LEFT_ARROW  &kp DOWN  &kp RIGHT  &trans
+&trans  &trans  &trans   &trans   &trans   &trans    &kp DEL  &trans                                       &trans
             >;
 
             sensor-bindings = <&scroll_up_down>;
