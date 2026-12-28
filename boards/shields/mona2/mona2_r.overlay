@@ -69,6 +69,7 @@
     device = <&trackball_central>;
 
     input-processors =
+        <&sensor_rotation_right>,
         <&zip_temp_layer 5 1200>;
 
     scroller {
@@ -96,11 +97,11 @@
         require-prior-idle-ms = <200>;
 
         excluded-positions = <
-            5
-            7
             8
-            30
-            31
+            17
+            19
+            33
+            34
         >;
     };
 };
