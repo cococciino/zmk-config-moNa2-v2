@@ -69,7 +69,7 @@
     device = <&trackball_central>;
 
     input-processors =
-        <&sensor_rotation_right>,
+        <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
         <&zip_temp_layer 5 1200>;
 
     scroller {
