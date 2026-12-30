@@ -122,7 +122,7 @@
 &kp EQUAL     &kp KP_NUMBER_0  &trans           &trans           &trans                &trans    &kp DELETE  &trans                                                                    &trans
             >;
 
-            sensor-bindings = <&inc_dec_kp (LC(KP_MINUS)) LC(KP_PLUS)>;
+            sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
         };
 
         layer_2 {
